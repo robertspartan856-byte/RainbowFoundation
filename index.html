@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rainbow Foundation | Premium and Classic</title>
+  <meta name="description" content="Rainbow Foundation presents a timeless, elegant online presence rooted in purpose and excellence." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0f172a;
+      --gold: #c9a227;
+      --cream: #f8f3e8;
+      --text: #243244;
+      --muted: #6b7280;
+      --border: rgba(15, 23, 42, 0.12);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #f8f3e8 0%, #ffffff 100%);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .page {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 24px 24px 48px;
+    }
+
+    .shell {
+      background: rgba(255,255,255,0.9);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+      overflow: hidden;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 32px;
+      border-bottom: 1px solid var(--border);
+      background: #fff;
+    }
+
+    .brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.7rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--navy);
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: var(--text);
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+      padding: 56px 32px 40px;
+      align-items: center;
+      background: linear-gradient(120deg, #fff 0%, var(--cream) 100%);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 8px 14px;
+      border: 1px solid #e5d7aa;
+      border-radius: 999px;
+      background: #fffdf8;
+      color: var(--gold);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.3rem, 4vw, 3.3rem);
+      line-height: 1.1;
+      color: var(--navy);
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      max-width: 620px;
+      color: var(--muted);
+      font-size: 1.02rem;
+      margin-bottom: 24px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-weight: 600;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+
+    .btn-primary {
+      background: var(--navy);
+      color: #fff;
+      box-shadow: 0 10px 20px rgba(15, 23, 42, 0.12);
+    }
+
+    .btn-secondary {
+      background: #fff;
+      color: var(--navy);
+      border: 1px solid var(--border);
+    }
+
+    .hero-card {
+      background: var(--navy);
+      color: #fff;
+      padding: 28px;
+      border-radius: 20px;
+      box-shadow: 0 16px 35px rgba(15, 23, 42, 0.15);
+    }
+
+    .hero-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      margin-bottom: 10px;
+    }
+
+    .hero-card p { color: rgba(255,255,255,0.84); margin-bottom: 12px; }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .stat {
+      background: rgba(201,162,39,0.16);
+      padding: 12px;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .stat strong { display: block; font-size: 1.1rem; color: #ffd66a; }
+
+    section { padding: 36px 32px; }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      margin-bottom: 20px;
+      max-width: 700px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .card h4 { color: var(--navy); margin-bottom: 8px; }
+
+    .card p { color: var(--muted); font-size: 0.95rem; }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 0.95fr;
+      gap: 22px;
+      align-items: center;
+      background: #fcfaf6;
+    }
+
+    .quote {
+      border-left: 3px solid var(--gold);
+      padding-left: 16px;
+      font-style: italic;
+      color: var(--navy);
+      font-size: 1.1rem;
+    }
+
+    footer {
+      padding: 24px 32px 32px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero, .about, .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      header, .hero, section, footer {
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+
+      header {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+      }
+
+      nav a { margin-left: 0; margin-right: 16px; }
+      .stats { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="shell">
+      <header>
+        <div class="brand">Rainbow Foundation</div>
+        <nav>
+          <a href="#about">About</a>
+          <a href="#values">Values</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div>
+            <div class="eyebrow">Classic • Premium • Purposeful</div>
+            <h1>A distinguished presence for meaningful impact.</h1>
+            <p>Rainbow Foundation is built around elegance, trust, and a commitment to creating lasting value. This refined website reflects a polished identity that feels timeless and confident.</p>
+            <div class="buttons">
+              <a class="btn btn-primary" href="#contact">Get in Touch</a>
+              <a class="btn btn-secondary" href="#about">Discover More</a>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <h3>Why it feels premium</h3>
+            <p>Every detail is designed to communicate clarity, warmth, and authority—without losing the human touch.</p>
+            <div class="stats">
+              <div class="stat"><strong>Trusted</strong>Presence</div>
+              <div class="stat"><strong>Elegant</strong>Design</div>
+              <div class="stat"><strong>Focused</strong>Mission</div>
+            </div>
+          </div>
+        </section>
+
+        <section id="values">
+          <h2 class="section-title">Core Values</h2>
+          <p class="section-intro">A strong brand is shaped by the principles it stands for. Rainbow Foundation is grounded in integrity, vision, and thoughtful service.</p>
+          <div class="cards">
+            <div class="card">
+              <h4>Integrity</h4>
+              <p>Every interaction is guided by transparency, respect, and strong ethical standards.</p>
+            </div>
+            <div class="card">
+              <h4>Excellence</h4>
+              <p>We believe premium presentation and careful execution create lasting confidence.</p>
+            </div>
+            <div class="card">
+              <h4>Community</h4>
+              <p>Our work is centered on connection, service, and a lasting positive influence.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="about" id="about">
+          <div>
+            <h2 class="section-title">About Rainbow Foundation</h2>
+            <p class="section-intro">The foundation is designed to feel refined and current, while staying rooted in timeless values. It offers a strong first impression that reflects purpose and professionalism.</p>
+          </div>
+          <div class="quote">“A brand that is elegant, focused, and sincere leaves a lasting impression.”</div>
+        </section>
+      </main>
+
+      <footer id="contact">
+        <span>© 2026 Rainbow Foundation</span>
+        <span>hello@rainbowfoundation.org</span>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
